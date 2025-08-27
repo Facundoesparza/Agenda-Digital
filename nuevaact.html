@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Actividad</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="layout">
+        <nav>
+            <h2><img src="img/logos/book-solid-full.svg" alt="">Agenda</h2>
+            <ul>
+              <li><a href="index.html"><img src="img/logos/house-user-solid-full.svg" alt="">Home</a></li>
+               <li><a href="micalendario.html"><img src="img/logos/calendar-days-solid-full.svg" alt="">Mi Calendario</a></li>
+                <li><a href="nuevaact.html"><img src="img/logos/plus-solid-full.svg" alt="">Nueva Actividad</a></li>
+                <li><a href="usuarios.html"><img src="img/logos/users-solid-full.svg" alt="">Usuarios</a></li>
+                <li><a href=""><img src="img/logos/gear-solid-full.svg" alt="">Configuración</a></li>
+            </ul>
+        </nav>
+
+        <div class="contenido"> 
+            <header>
+                <h1>Nueva Actividad</h1>
+                <div>Fecha actual</div>
+            </header>
+
+            <main class="main-form">
+                <section class="form-actividad">
+                    <h2>Datos de la nueva actividad</h2>
+                    <form class="form">
+                        <label for="titulo">Título:</label>
+                        <input type="text" id="titulo" name="titulo" required>
+
+                        <label for="descripcion">Descripción:</label>
+                        <textarea id="descripcion" name="descripcion" rows="3"></textarea>
+
+                        <label for="fecha">Fecha:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+
+                        <div>
+                            <label for="hora-inicio">Hora inicio:</label>
+                            <input type="time" id="hora-inicio" name="hora-inicio">
+
+                            <label for="hora-fin">Hora fin:</label>
+                            <input type="time" id="hora-fin" name="hora-fin">
+                        </div>
+
+                        <label for="categoria">Categoría:</label>
+                        <select id="categoria" name="categoria">
+                            <option value="trabajo">Trabajo</option>
+                            <option value="personal">Personal</option>
+                            <option value="medico">Médico</option>
+                            <option value="otro">Otro</option>
+                        </select>
+
+                        <label>Prioridad:</label>
+                        <div>
+                            <label><input type="radio" name="prioridad" value="alta"> Alta</label>
+                            <label><input type="radio" name="prioridad" value="media"> Media</label>
+                            <label><input type="radio" name="prioridad" value="baja"> Baja</label>
+                        </div>
+
+                        <button class="button" type="submit">Guardar Actividad</button>
+                    </form>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <footer></footer>
+</body>
+</html>
